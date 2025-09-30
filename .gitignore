@@ -1,0 +1,13 @@
+# Arquivos do SQLite
+*.db
+*.sqlite3
+
+# Arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual
+venv/
+.env/
